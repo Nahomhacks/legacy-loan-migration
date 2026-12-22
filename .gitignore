@@ -1,0 +1,10 @@
+# Rebuilt by scripts/parse_records.py on every run
+data/out/
+*.sqlite
+*.sqlite-journal
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+*.local.md
